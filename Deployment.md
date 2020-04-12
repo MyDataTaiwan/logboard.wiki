@@ -1,5 +1,5 @@
 1. Update the latest code on the cloud instance.
-1. Comment out `path('dashboard/',...)` in `mylog14Dashboard/urls/py`.
+1. Comment out `path('dashboard/',...)` in `mylog14Dashboard/urls/py` ([issue #4](https://github.com/MyDataTaiwan/mylog14-dashboard/issues/4)).
 1. Re-create database
 
     ```bash
