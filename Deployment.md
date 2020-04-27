@@ -9,3 +9,15 @@
 
 1. Uncomment `path('dashboard/',...)`
 1. You should be able to access the dashboard URL now.
+
+# Update Dependencies
+
+Backend is using Gunicorn in a virtual environment. You can follow the steps to update the Python dependencies:
+
+```
+$ cd mylog14-dashboard/
+$ source venv/bin/activate
+(venv) $ python3 -m pip install -r requirements.txt
+(venv) $ deactivate
+$ sudo service supervisor restart
+```
