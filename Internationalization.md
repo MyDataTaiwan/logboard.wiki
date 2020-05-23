@@ -1,4 +1,6 @@
-# Contribute i18n Updates 
+# Community Member
+
+## How to Contribute i18n Updates 
 
 1. Find the i18n file of the target language.
     1. Go to `locale/<language>`
@@ -12,7 +14,9 @@
 1. Wait for PR review.
     1. If the review is pass, your work will benefit the global users in the next release.
 
-# Deploy New i18n Updates
+# Developer
+
+## How to Deploy i18n Updates
 
 1. If the language is newly supported, generate the i18n raw file (.po)
 
