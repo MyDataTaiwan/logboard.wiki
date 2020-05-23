@@ -18,7 +18,9 @@
 
 ## How to Deploy i18n Updates
 
-1. If the language is newly supported, generate the i18n raw file (.po)
+1. Generate or update the i18n raw file (.po)
+
+    If the language is newly supported, generate by
 
     ```
     # The <language> will be the same as the dirname locale/<language>.
@@ -26,6 +28,12 @@
     #     English: en
     #     Traditional Chinese: zh_Hant
     $ python3 manage.py makemessages -l <language>
+    ```
+
+    Else, update by
+
+    ```
+    $ python3 manage.py makemessages
     ```
 
 1. Generate the i18n binary file (.mo)
